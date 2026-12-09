@@ -8,7 +8,7 @@ import '../models/meal.dart';
 /// so they are still there after the app is closed and opened again.
 ///
 /// shared_preferences can only store simple types, so each meal is turned
-/// into a JSON string and we store a List<String>.
+/// into a JSON string and we store a `List<String>`.
 class FavoritesStorage {
   static const String _key = 'favorite_meals';
 
