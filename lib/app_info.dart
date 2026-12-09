@@ -2,8 +2,8 @@
 /// Change these values to make the app yours.
 class AppInfo {
   /// Shown in the app bar. The launcher label (the name under the app icon)
-  /// is set separately in android/app/src/main/AndroidManifest.xml
-  /// (android:label) and ios/Runner/Info.plist (CFBundleDisplayName).
+  /// is set separately in android/app/src/main/res/values/strings.xml
+  /// (app_name) and ios/Runner/Info.plist (CFBundleDisplayName).
   static const String appName = "Bipin's Kitchen";
 
   static const String studentName = 'Bipin';

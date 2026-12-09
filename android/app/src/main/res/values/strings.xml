@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The launcher label (name under the app icon). -->
+    <string name="app_name">Bipin\'s Kitchen</string>
+</resources>
