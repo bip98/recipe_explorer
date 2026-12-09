@@ -31,8 +31,9 @@ class FavoritesStorage {
   /// Writes the whole list of favorites, replacing the old one.
   Future<void> _saveFavorites(List<Meal> meals) async {
     final prefs = await SharedPreferences.getInstance();
-    final List<String> texts =
-        meals.map((meal) => jsonEncode(meal.toJson())).toList();
+    final List<String> texts = meals
+        .map((meal) => jsonEncode(meal.toJson()))
+        .toList();
     await prefs.setStringList(_key, texts);
   }
 

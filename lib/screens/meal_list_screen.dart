@@ -15,7 +15,7 @@ class MealListScreen extends StatefulWidget {
   final MealApi api;
 
   MealListScreen({super.key, this.category, this.area, MealApi? api})
-      : api = api ?? MealApi();
+    : api = api ?? MealApi();
 
   @override
   State<MealListScreen> createState() => _MealListScreenState();

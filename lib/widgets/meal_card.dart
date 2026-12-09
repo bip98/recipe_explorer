@@ -21,9 +21,10 @@ class MealCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // Search results also know the category and area, so we show them.
-    final details = [meal.category, meal.area]
-        .where((text) => text != null && text.isNotEmpty)
-        .join(' • ');
+    final details = [
+      meal.category,
+      meal.area,
+    ].where((text) => text != null && text.isNotEmpty).join(' • ');
 
     return Card(
       margin: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),

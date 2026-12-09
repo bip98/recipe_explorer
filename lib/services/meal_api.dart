@@ -51,7 +51,10 @@ class MealApi {
     }
 
     try {
-      return jsonDecode(response.body) as Map<String, dynamic>;
+      // Decode the bytes as UTF-8 so letters like "é" in recipe names
+      // are shown correctly.
+      return jsonDecode(utf8.decode(response.bodyBytes))
+          as Map<String, dynamic>;
     } catch (e) {
       throw ApiException('The server sent data we could not read.');
     }
@@ -81,14 +84,18 @@ class MealApi {
   /// Meal list screen: meals in one category. Endpoint: /filter.php?c=Seafood
   /// These meals only have id, name and thumbnail.
   Future<List<Meal>> fetchMealsByCategory(String category) async {
-    final data = await _getJson('/filter.php?c=${Uri.encodeQueryComponent(category)}');
+    final data = await _getJson(
+      '/filter.php?c=${Uri.encodeQueryComponent(category)}',
+    );
     return _parseMeals(data);
   }
 
   /// Detail screen: the full recipe. Endpoint: /lookup.php?i=52772
   /// Returns null when no meal has this id.
   Future<Meal?> fetchMealDetail(String id) async {
-    final data = await _getJson('/lookup.php?i=${Uri.encodeQueryComponent(id)}');
+    final data = await _getJson(
+      '/lookup.php?i=${Uri.encodeQueryComponent(id)}',
+    );
     final meals = _parseMeals(data);
     return meals.isEmpty ? null : meals.first;
   }
@@ -96,7 +103,9 @@ class MealApi {
   /// Search screen: meals whose name contains [name].
   /// Endpoint: /search.php?s=chicken
   Future<List<Meal>> searchMeals(String name) async {
-    final data = await _getJson('/search.php?s=${Uri.encodeQueryComponent(name)}');
+    final data = await _getJson(
+      '/search.php?s=${Uri.encodeQueryComponent(name)}',
+    );
     return _parseMeals(data);
   }
 
@@ -123,7 +132,9 @@ class MealApi {
 
   /// Bonus: meals from one area. Endpoint: /filter.php?a=Italian
   Future<List<Meal>> fetchMealsByArea(String area) async {
-    final data = await _getJson('/filter.php?a=${Uri.encodeQueryComponent(area)}');
+    final data = await _getJson(
+      '/filter.php?a=${Uri.encodeQueryComponent(area)}',
+    );
     return _parseMeals(data);
   }
 }

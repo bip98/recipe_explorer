@@ -59,10 +59,6 @@ class Meal {
   /// because the detail screen loads the full recipe again with lookup.php.
   /// The keys are the same as the API keys, so Meal.fromJson can read it back.
   Map<String, dynamic> toJson() {
-    return {
-      'idMeal': id,
-      'strMeal': name,
-      'strMealThumb': thumbnailUrl,
-    };
+    return {'idMeal': id, 'strMeal': name, 'strMealThumb': thumbnailUrl};
   }
 }
