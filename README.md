@@ -8,9 +8,9 @@ and save favorites on the device. Recipe data comes from [TheMealDB](https://www
 | | |
 |---|---|
 | **Name** | Danuwar Bipin Singh |
-| **Student ID** | 2024691146<!-- TODO: your student ID --> |
-| **App name** | Mom's Recipe <!-- TODO: your app name --> | |
-| **Flutter version** | Flutter 3.50.2 • channel stable <!-- TODO: paste the first line of `flutter --version` from your computer --> |
+| **Student ID** | 2024691146 |
+| **App name** | Mom's Recipe |
+| **Flutter version** | Flutter 3.50.2 • channel stable |
 
 ## How to run
 

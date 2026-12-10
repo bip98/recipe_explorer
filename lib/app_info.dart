@@ -6,9 +6,8 @@ class AppInfo {
   /// (app_name) and ios/Runner/Info.plist (CFBundleDisplayName).
   static const String appName = "Mom's Recipe";
 
-  static const String studentName = 'Bipin';
+  static const String studentName = 'Danuwar Bipin Singh';
 
-  // TODO: put your real student ID here.
   static const String studentId = '2024691146';
 
   /// Your photo. Replace assets/images/profile.png with your own picture
