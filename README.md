@@ -1,4 +1,4 @@
-# Bipin's Kitchen (Recipe Explorer)
+# Mom's Recipe (Recipe Explorer)
 
 Final project for **Mobile App Design (Flutter), 2026-2**.
 
@@ -8,8 +8,8 @@ and save favorites on the device. Recipe data comes from [TheMealDB](https://www
 | | |
 |---|---|
 | **Name** | Bipin |
-| **Student ID** | 2026XXXXXX <!-- TODO: your student ID --> |
-| **App name** | Bipin's Kitchen |
+| **Student ID** | 2024691146 <!-- TODO: your student ID --> |
+| **App name** | Mom's Recipe |
 | **Flutter version** | Flutter 3.50.2 • channel stable <!-- TODO: paste the first line of `flutter --version` from your computer --> |
 
 ## How to run
